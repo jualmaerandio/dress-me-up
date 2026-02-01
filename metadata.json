@@ -1,0 +1,7 @@
+{
+  "name": "IdentitySafe AI Stylist",
+  "description": "Professional photo transformation tool that applies themed costumes and cinematic environments while maintaining 100% facial identity fidelity using advanced Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
